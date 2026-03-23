@@ -7,25 +7,45 @@
   <style>
     body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fff6e5; color:#4b3e2f; }
     header { background:#d87e3f; color:white; padding:20px; text-align:center; }
-    main { padding:20px; max-width:800px; margin:auto; }
+    nav a { margin:0 10px; color:white; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+    main { padding:20px; max-width:900px; margin:auto; }
     h1 { margin-top:0; }
-    footer { text-align:center; padding:15px; color:#555; font-size:0.9rem; }
+    .hero { width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:20px; }
     .gallery { display:flex; flex-wrap:wrap; gap:10px; margin-top:15px; }
-    .gallery img { width: calc(33% - 10px); border-radius:8px; }
+    .gallery img { width:calc(33% - 10px); border-radius:8px; }
+    footer { text-align:center; padding:15px; color:#555; font-size:0.9rem; margin-top:20px; }
+    a.back { display:inline-block; margin-top:20px; color:#b1531f; text-decoration:none; font-weight:bold; }
+    a.back:hover { text-decoration:underline; }
   </style>
 </head>
 <body>
   <header>
     <h1>Local Artist Portfolio</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
   </header>
+
   <main>
-    <p>Showcase your artwork and connect with fans with this simple demo portfolio.</p>
+    <img src="https://picsum.photos/900/200?random=11" alt="Hero art" class="hero">
+    <p>Welcome to this demo portfolio! Showcase your artwork, connect with fans, and highlight your creative projects.</p>
+
+    <h2>Gallery</h2>
     <div class="gallery">
-      <img src="https://picsum.photos/200/150?random=4" alt="Artwork 1">
-      <img src="https://picsum.photos/200/150?random=5" alt="Artwork 2">
-      <img src="https://picsum.photos/200/150?random=6" alt="Artwork 3">
+      <img src="https://picsum.photos/250/150?random=12" alt="Artwork 1">
+      <img src="https://picsum.photos/250/150?random=13" alt="Artwork 2">
+      <img src="https://picsum.photos/250/150?random=14" alt="Artwork 3">
+      <img src="https://picsum.photos/250/150?random=15" alt="Artwork 4">
+      <img src="https://picsum.photos/250/150?random=16" alt="Artwork 5">
+      <img src="https://picsum.photos/250/150?random=17" alt="Artwork 6">
     </div>
+
+    <a href="../" class="back">← Back to Maple Webs</a>
   </main>
+
   <footer>&copy; 2026 Local Artist Demo | Built with 🍁 & 💻</footer>
 </body>
 </html>
