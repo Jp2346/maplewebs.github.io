@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maple Webs</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #fff6e5, #f5e0c3); /* warm, maple vibes */
+      color: #4b3e2f; /* earthy brown text */
+    }
+
+    header {
+      background-color: #d87e3f; /* maple orange */
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .demo-sites {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .site-card {
+      background: #fff8f0; /* soft maple-y card background */
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 250px;
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .site-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .site-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-bottom: 3px solid #d87e3f; /* maple-colored accent */
+    }
+
+    .site-card h3 {
+      margin: 10px 0 5px;
+      color: #b1531f;
+    }
+
+    .site-card p {
+      margin: 0 0 15px;
+      font-size: 0.9rem;
+      color: #7a5a42;
+    }
+
+    .cta {
+      display: block;
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .cta a {
+      background-color: #b1531f; /* darker maple orange */
+      color: white;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.2s;
+    }
+
+    .cta a:hover {
+      background-color: #9b4220;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    /* Optional leaf icon accents */
+    .leaf {
+      color: #d87e3f;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><span class="leaf">🍁</span>Maple Webs</h1>
+    <p>Fast, clean websites with a cozy, Vermont vibe</p>
+  </header>
+
+  <main>
+    <section class="demo-sites">
+      <div class="site-card">
+        <img src="https://via.placeholder.com/250x150.png?text=Maple+Bakery" alt="Maple Bakery Demo">
+        <h3>Maple Bakery</h3>
+        <p>Sweet and simple website for your local bakery.</p>
+      </div>
+      <div class="site-card">
+        <img src="https://via.placeholder.com/250x150.png?text=Vermont+Cafe" alt="Vermont Cafe Demo">
+        <h3>Vermont Cafe</h3>
+        <p>Cozy website to showcase menu and hours.</p>
+      </div>
+      <div class="site-card">
+        <img src="https://via.placeholder.com/250x150.png?text=Local+Artist" alt="Local Artist Portfolio Demo">
+        <h3>Local Artist</h3>
+        <p>Portfolio site to highlight your artwork and connect with fans.</p>
+      </div>
+    </section>
+
+    <div class="cta">
+      <a href="mailto:youremail@example.com">Get Your Website Today!</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Maple Webs | Built with 🍁 & 💻
+  </footer>
+</body>
+</html>
