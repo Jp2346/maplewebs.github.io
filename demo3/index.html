@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Local Artist Demo</title>
+  <title>Local Artist Portfolio Demo</title>
   <style>
     body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fff6e5; color:#4b3e2f; }
     header { background:#d87e3f; color:white; padding:20px; text-align:center; }
@@ -12,8 +12,8 @@
     main { padding:20px; max-width:900px; margin:auto; }
     h1 { margin-top:0; }
     .hero { width:100%; height:200px; object-fit:cover; border-radius:10px; margin-bottom:20px; }
-    .gallery { display:flex; flex-wrap:wrap; gap:10px; margin-top:15px; }
-    .gallery img { width:calc(33% - 10px); border-radius:8px; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; margin-top:20px; }
+    .gallery img { width:100%; height:150px; object-fit:cover; border-radius:8px; }
     footer { text-align:center; padding:15px; color:#555; font-size:0.9rem; margin-top:20px; }
     a.back { display:inline-block; margin-top:20px; color:#b1531f; text-decoration:none; font-weight:bold; }
     a.back:hover { text-decoration:underline; }
@@ -30,22 +30,22 @@
   </header>
 
   <main>
-    <img src="https://source.unsplash.com/900x200/?art,paint" alt="Hero art" class="hero">
-    <p>Welcome to this demo portfolio! Showcase your artwork, connect with fans, and highlight your creative projects.</p>
+    <img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=900&q=80" alt="Artist hero" class="hero">
+    <p>Welcome! This portfolio showcases creative work, from paintings to designs, all with a personal touch.</p>
 
     <h2>Gallery</h2>
     <div class="gallery">
-      <img src="https://source.unsplash.com/250x150/?painting" alt="Artwork 1">
-      <img src="https://source.unsplash.com/250x150/?digital,art" alt="Artwork 2">
-      <img src="https://source.unsplash.com/250x150/?sketch" alt="Artwork 3">
-      <img src="https://source.unsplash.com/250x150/?sculpture" alt="Artwork 4">
-      <img src="https://source.unsplash.com/250x150/?illustration" alt="Artwork 5">
-      <img src="https://source.unsplash.com/250x150/?gallery" alt="Artwork 6">
+      <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=400&q=80" alt="Art 1">
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=400&q=80" alt="Art 2">
+      <img src="https://images.unsplash.com/photo-1526318472351-bc5f3ae1baf9?auto=format&fit=crop&w=400&q=80" alt="Art 3">
+      <img src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?auto=format&fit=crop&w=400&q=80" alt="Art 4">
+      <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b?auto=format&fit=crop&w=400&q=80" alt="Art 5">
+      <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=400&q=80" alt="Art 6">
     </div>
 
-    <a href="../" class="back">← Back to Maple Webs</a>
+    <a href="../index.html" class="back">← Back to Maple Webs</a>
   </main>
 
-  <footer>&copy; 2026 Local Artist Demo | Built with 🍁 & 💻</footer>
+  <footer>&copy; 2026 Local Artist Portfolio Demo | Built with 🍁 & 💻</footer>
 </body>
 </html>
