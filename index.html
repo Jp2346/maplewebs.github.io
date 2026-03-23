@@ -9,12 +9,12 @@
       margin: 0;
       padding: 0;
       font-family: 'Arial', sans-serif;
-      background: linear-gradient(135deg, #fff6e5, #f5e0c3); /* warm, maple vibes */
-      color: #4b3e2f; /* earthy brown text */
+      background: linear-gradient(135deg, #fff6e5, #f5e0c3);
+      color: #4b3e2f;
     }
 
     header {
-      background-color: #d87e3f; /* maple orange */
+      background-color: #d87e3f;
       color: white;
       padding: 30px 20px;
       text-align: center;
@@ -43,17 +43,20 @@
       justify-content: center;
     }
 
-    .site-card {
-      background: #fff8f0; /* soft maple-y card background */
+    a.site-card {
+      background: #fff8f0;
       border-radius: 12px;
       box-shadow: 0 5px 15px rgba(0,0,0,0.1);
       width: 250px;
       text-align: center;
       overflow: hidden;
       transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none; /* remove underline */
+      color: inherit; /* keep text color */
+      display: block;
     }
 
-    .site-card:hover {
+    a.site-card:hover {
       transform: translateY(-5px);
       box-shadow: 0 10px 25px rgba(0,0,0,0.2);
     }
@@ -62,7 +65,7 @@
       width: 100%;
       height: 150px;
       object-fit: cover;
-      border-bottom: 3px solid #d87e3f; /* maple-colored accent */
+      border-bottom: 3px solid #d87e3f;
     }
 
     .site-card h3 {
@@ -83,7 +86,7 @@
     }
 
     .cta a {
-      background-color: #b1531f; /* darker maple orange */
+      background-color: #b1531f;
       color: white;
       text-decoration: none;
       padding: 15px 30px;
@@ -103,7 +106,6 @@
       font-size: 0.9rem;
     }
 
-    /* Optional leaf icon accents */
     .leaf {
       color: #d87e3f;
       margin-right: 5px;
@@ -118,21 +120,21 @@
 
   <main>
     <section class="demo-sites">
-      <div class="site-card">
-        <img src="https://via.placeholder.com/250x150.png?text=Maple+Bakery" alt="Maple Bakery Demo">
+      <a href="https://jp2346.github.io/maple-webs/demo1" target="_blank" class="site-card">
+        <img src="https://picsum.photos/250/150?random=1" alt="Maple Bakery Demo">
         <h3>Maple Bakery</h3>
         <p>Sweet and simple website for your local bakery.</p>
-      </div>
-      <div class="site-card">
-        <img src="https://via.placeholder.com/250x150.png?text=Vermont+Cafe" alt="Vermont Cafe Demo">
+      </a>
+      <a href="https://jp2346.github.io/maple-webs/demo2" target="_blank" class="site-card">
+        <img src="https://picsum.photos/250/150?random=2" alt="Vermont Cafe Demo">
         <h3>Vermont Cafe</h3>
         <p>Cozy website to showcase menu and hours.</p>
-      </div>
-      <div class="site-card">
-        <img src="https://via.placeholder.com/250x150.png?text=Local+Artist" alt="Local Artist Portfolio Demo">
+      </a>
+      <a href="https://jp2346.github.io/maple-webs/demo3" target="_blank" class="site-card">
+        <img src="https://picsum.photos/250/150?random=3" alt="Local Artist Demo">
         <h3>Local Artist</h3>
         <p>Portfolio site to highlight your artwork and connect with fans.</p>
-      </div>
+      </a>
     </section>
 
     <div class="cta">
