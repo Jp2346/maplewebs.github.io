@@ -6,139 +6,69 @@
   <title>Maple Webs</title>
   <style>
     body, html {
-      margin: 0;
-      padding: 0;
+      margin: 0; padding: 0;
       font-family: 'Arial', sans-serif;
       background: linear-gradient(135deg, #fff6e5, #f5e0c3);
       color: #4b3e2f;
     }
+    header { background: #d87e3f; color: white; padding: 30px 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
 
-    header {
-      background-color: #d87e3f;
-      color: white;
-      padding: 30px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 2.5rem;
-    }
-
-    header p {
-      font-size: 1.2rem;
-      margin-top: 10px;
-    }
-
-    main {
-      max-width: 1000px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
-    .demo-sites {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      justify-content: center;
-    }
+    main { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    .demo-sites { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
 
     a.site-card {
-      background: #fff8f0;
-      border-radius: 12px;
+      background: #fff8f0; border-radius: 12px;
+      width: 250px; text-align: center;
+      text-decoration: none; color: inherit;
       box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-      width: 250px;
-      text-align: center;
-      overflow: hidden;
-      transition: transform 0.2s, box-shadow 0.2s;
-      text-decoration: none;
-      color: inherit;
-      display: block;
-    }
-
-    a.site-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-    }
-
-    .site-card img {
-      width: 100%;
-      height: 150px;
-      object-fit: cover;
-      border-bottom: 3px solid #d87e3f;
       transition: transform 0.2s;
     }
+    a.site-card:hover { transform: translateY(-5px); }
 
-    a.site-card:hover img {
-      transform: scale(1.05);
+    .site-card img {
+      width: 100%; height: 150px;
+      object-fit: cover; border-bottom: 3px solid #d87e3f;
     }
+    .site-card h3 { margin: 10px 0 5px; color: #b1531f; }
+    .site-card p { margin:0 0 15px; font-size: 0.9rem; color: #7a5a42; }
 
-    .site-card h3 {
-      margin: 10px 0 5px;
-      color: #b1531f;
-    }
-
-    .site-card p {
-      margin: 0 0 15px;
-      font-size: 0.9rem;
-      color: #7a5a42;
-    }
-
-    .cta {
-      display: block;
-      text-align: center;
-      margin: 40px 0;
-    }
-
+    .cta { text-align: center; margin: 40px 0; }
     .cta a {
-      background-color: #b1531f;
-      color: white;
-      text-decoration: none;
-      padding: 15px 30px;
-      border-radius: 8px;
-      font-weight: bold;
-      transition: background-color 0.2s;
+      background: #b1531f; color: white;
+      padding:15px 30px; border-radius:8px;
+      text-decoration: none; font-weight:bold;
     }
+    .cta a:hover { background:#9b4220; }
 
-    .cta a:hover {
-      background-color: #9b4220;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      color: #555;
-      font-size: 0.9rem;
-    }
-
-    .leaf {
-      color: #d87e3f;
-      margin-right: 5px;
-    }
+    footer { text-align:center; padding:20px; color:#555; font-size:0.9rem; }
   </style>
 </head>
 <body>
   <header>
-    <h1><span class="leaf">🍁</span>Maple Webs</h1>
+    <h1>🍁 Maple Webs</h1>
     <p>Fast, clean websites with a cozy, Vermont vibe</p>
   </header>
 
   <main>
     <section class="demo-sites">
-      <a href="https://jp2346.github.io/maple-webs/demo1" target="_blank" class="site-card">
-        <img src="https://source.unsplash.com/250x150/?bakery,pastries" alt="Maple Bakery Demo">
+      <a href="https://jp2346.github.io/maple-webs/demo1" class="site-card" target="_blank">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=400&q=80" alt="Maple Bakery">
         <h3>Maple Bakery</h3>
-        <p>Sweet and simple website for your local bakery.</p>
+        <p>Sweet bakery website with cozy vibes</p>
       </a>
-      <a href="https://jp2346.github.io/maple-webs/demo2" target="_blank" class="site-card">
-        <img src="https://source.unsplash.com/250x150/?cafe,coffee" alt="Vermont Cafe Demo">
-        <h3>Vermont Cafe</h3>
-        <p>Cozy website to showcase menu and hours.</p>
+
+      <a href="https://jp2346.github.io/maple-webs/demo2" class="site-card" target="_blank">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" alt="Vermont Cafe">
+        <h3>Vermont Café</h3>
+        <p>Warm coffee & breakfast style site</p>
       </a>
-      <a href="https://jp2346.github.io/maple-webs/demo3" target="_blank" class="site-card">
-        <img src="https://source.unsplash.com/250x150/?art,painting" alt="Local Artist Demo">
+
+      <a href="https://jp2346.github.io/maple-webs/demo3" class="site-card" target="_blank">
+        <img src="https://images.unsplash.com/photo-1496307653780-42ee777d4833?auto=format&fit=crop&w=400&q=80" alt="Artist Portfolio">
         <h3>Local Artist</h3>
-        <p>Portfolio site to highlight your artwork and connect with fans.</p>
+        <p>Portfolio to showcase creative work</p>
       </a>
     </section>
 
@@ -147,8 +77,6 @@
     </div>
   </main>
 
-  <footer>
-    &copy; 2026 Maple Webs | Built with 🍁 & 💻
-  </footer>
+  <footer>&copy; 2026 Maple Webs | Built with 🍁 & 💻</footer>
 </body>
 </html>
